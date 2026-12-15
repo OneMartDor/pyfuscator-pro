@@ -65,6 +65,8 @@ For Termux Users
 
 ```bash
 pkg update && pkg install python nodejs
+```
+```bash
 python pyfuscator.py
 ```
 
