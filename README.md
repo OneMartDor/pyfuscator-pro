@@ -264,7 +264,7 @@ Bash obfuscation not working:
 
 ```bash
 # Install bash-obfuscate
-npm install -g bash-obfuscate
+npm install -g cd /storage/emulated/0/Download/pyfuscator-pro-main
 ```
 
 Permission denied:
