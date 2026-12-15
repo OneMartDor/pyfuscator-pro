@@ -42,7 +42,9 @@ PyFuscator Pro is a sophisticated code obfuscation tool designed to protect your
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/CHICO-CP/pyfuscator-pro.git
+git clone https://github.com/OneMartDor/pyfuscator-pro.git
+```
+```bash
 cd pyfuscator-pro
 ```
 
