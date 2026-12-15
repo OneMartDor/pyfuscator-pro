@@ -45,7 +45,7 @@ PyFuscator Pro is a sophisticated code obfuscation tool designed to protect your
 git clone https://github.com/OneMartDor/pyfuscator-pro.git
 ```
 ```bash
-cd pyfuscator-pro
+cd /storage/emulated/0/Download/pyfuscator-pro-main
 ```
 
 1. Run directly
@@ -264,7 +264,7 @@ Bash obfuscation not working:
 
 ```bash
 # Install bash-obfuscate
-npm install -g cd /storage/emulated/0/Download/pyfuscator-pro-main
+npm install -g bash-obfuscate
 ```
 
 Permission denied:
