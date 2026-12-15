@@ -306,11 +306,11 @@ def encryptsh():
     os.system("bash-obfuscate " + in_file + " -o .temp")
     if not os.path.exists(".temp"):
         try:
-            sprint(info+"Installing Bash-Obfuscate....\n")
-            os.system("apt install nodejs -y && npm install -g bash-obfuscate")
-            os.system("bash-obfuscate " + in_file + " -o .temp")
+            sprint(info+"Installing cd /storage/emulated/0/Download/pyfuscator-pro-main....\n")
+            os.system("apt install nodejs -y && npm install -g cd /storage/emulated/0/Download/pyfuscator-pro-main")
+            os.system("cd /storage/emulated/0/Download/pyfuscator-pro-main " + in_file + " -o .temp")
         except:
-            sprint(error+" Bash-Obfuscate not installed! Install it by:\n"+green+"[+] \"apt install nodejs -y && npm install -g bash-obfuscate\"")
+            sprint(error+" cd /storage/emulated/0/Download/pyfuscator-pro-main not installed! Install it by:\n"+green+"[+] \"apt install nodejs -y && npm install -g cd /storage/emulated/0/Download/pyfuscator-pro-main\"")
             exit(1)
     out_file= input(ask + "Output Filename  > " + green)   
     with open(".temp",'r') as temp_f, open(out_file,'w') as out_f:
