@@ -40,9 +40,9 @@ logo=f"""{green}╔═══╗────────────────�
 {red} ────╔═╝║
 {cyan} ────╚══╝ PyFuscator Pro v3.0
 {yellow}══════════════════════════════
-{cyan}[ Developer: Ghost Developer ]
-{blue}[ GitHub: github.com/CHICO-CP ]
-{green}[ Telegram: t.me/Gh0stDeveloper ]
+{cyan}[ Developer: RezaSnif Developer ]
+{blue}[ GitHub: github.com/RejctXvpn ]
+{green}[ Telegram: t.me/RezaSnif ]
 {yellow}══════════════════════════════"""
 
 # Normal slowly printer
@@ -58,9 +58,9 @@ def about():
     sprint(logo, 0.01)
     print(f"{cyan}[ToolName]  {purple} :[PyFuscator Pro]")
     print(f"{cyan}[Version]   {purple} :[3.0]")
-    print(f"{cyan}[Author]    {purple} :[Ghost Developer]")
-    print(f"{cyan}[Github]    {purple} :[https://github.com/CHICO-CP]")
-    print(f"{cyan}[Telegram] {purple}  :[t.me/Gh0stDeveloper]")
+    print(f"{cyan}[Author]    {purple} :[RezaSnif Developer]")
+    print(f"{cyan}[Github]    {purple} :[https://github.com/RejctXvpn]")
+    print(f"{cyan}[Telegram] {purple}  :[t.me/RezaSnif]")
     print(f"{cyan}[Methods]   {purple} :[Base64, Zlib, Marshal, Emoji, XOR, Multi-Layer]")
     ret=input(ask+"1 for main menu, 0 for exit  > "+green)
     if ret=="1":
@@ -153,9 +153,9 @@ def obfuscate_base64_marshal(file_content):
     # Codificar en base64
     b64_encoded = base64.b64encode(marshaled).decode()
     
-    code = f'''# Encrypted by Ghost Developer
-# GitHub: github.com/CHICO-CP
-# Telegram: t.me/Gh0stDeveloper
+    code = f'''# Encrypted by RezaSnif Developer
+# GitHub: github.com/RejctXvpn
+# Telegram: t.me/RezaSnif
 
 import base64, marshal
 
@@ -175,9 +175,9 @@ def obfuscate_zlib_marshal(file_content):
     # Serializar con marshal
     marshaled = marshal.dumps(compressed)
     
-    code = f'''# Encrypted by Ghost Developer
-# GitHub: github.com/CHICO-CP
-# Telegram: t.me/Gh0stDeveloper
+    code = f'''# Encrypted by RezaSnif Developer
+# GitHub: github.com/RejctXvpn
+# Telegram: t.me/RezaSnif
 
 import zlib, marshal
 
@@ -198,9 +198,9 @@ def obfuscate_xor_base64(file_content):
     # Codificar en base64
     b64_encoded = base64.b64encode(xor_encoded.encode()).decode()
     
-    code = f'''# Encrypted by Ghost Developer
-# GitHub: github.com/CHICO-CP
-# Telegram: t.me/Gh0stDeveloper
+    code = f'''# Encrypted by RezaSnif Developer
+# GitHub: github.com/RejctXvpn
+# Telegram: t.me/RezaSnif
 
 import base64
 
@@ -220,9 +220,9 @@ def obfuscate_double_base64(file_content):
     first_pass = base64.b64encode(file_content.encode()).decode()
     second_pass = base64.b64encode(first_pass.encode()).decode()
     
-    code = f'''# Encrypted by Ghost Developer
-# GitHub: github.com/CHICO-CP
-# Telegram: t.me/Gh0stDeveloper
+    code = f'''# Encrypted by RezaSnif Developer
+# GitHub: github.com/RejctXvpn
+# Telegram: t.me/RezaSnif
 
 import base64
 
@@ -249,9 +249,9 @@ def obfuscate_multi_layer(file_content, layers=3):
             key = 42
             current_content = ''.join(chr(ord(c) ^ key) for c in current_content)
     
-    code = f'''# Encrypted by Ghost Developer
-# GitHub: github.com/CHICO-CP
-# Telegram: t.me/Gh0stDeveloper
+    code = f'''# Encrypted by RezaSnif Developer
+# GitHub: github.com/RejctXvpn
+# Telegram: t.me/RezaSnif
 
 import base64, zlib
 
@@ -283,9 +283,9 @@ def obfuscate_bytearray_base64(file_content):
     byte_data = bytearray(file_content.encode())
     b64_encoded = base64.b64encode(bytes(byte_data)).decode()
     
-    code = f'''# Encrypted by Ghost Developer
-# GitHub: github.com/CHICO-CP
-# Telegram: t.me/Gh0stDeveloper
+    code = f'''# Encrypted by RezaSnif Developer
+# GitHub: github.com/RejctXvpn
+# Telegram: t.me/RezaSnif
 
 import base64
 
@@ -315,7 +315,7 @@ def encryptsh():
     out_file= input(ask + "Output Filename  > " + green)   
     with open(".temp",'r') as temp_f, open(out_file,'w') as out_f:
         filedata = temp_f.read()
-        out_f.write("# Encrypted by Ghost Developer\n# GitHub: github.com/CHICO-CP\n# Telegram: t.me/Gh0stDeveloper\n\n"+filedata)
+        out_f.write("# Encrypted by RezaSnif Developer\n# GitHub: github.com/RejctXvpn\n# Telegram: t.me/RezaSnif\n\n"+filedata)
     os.remove(".temp")
     sprint(f"{success}{out_file} saved in {pwd}")
     mover(out_file)
@@ -339,7 +339,7 @@ def decryptsh():
     os.remove(".temp1")
     with open(".temp2",'r') as temp_f2, open(out_file,'w') as out_f:
         filedata = temp_f2.read()
-        out_f.write("# Encrypted by Ghost Developer\n# GitHub: github.com/CHICO-CP\n# Telegram: t.me/Gh0stDeveloper\n\n"+filedata)
+        out_f.write("# Encrypted by RezaSnif Developer\n# GitHub: github.com/RejctXvpn\n# Telegram: t.me/RezaSnif\n\n"+filedata)
     os.remove(".temp2")
     sprint(f"{success}{out_file} saved in {pwd}")
     mover(out_file)
@@ -357,7 +357,7 @@ def encryptvar():
     with open(in_file, 'r', encoding='utf-8', errors='ignore') as in_f,open(out_file, 'w') as out_f:
        file_content = in_f.read()
        obfuscated_content = obfuscate(var * iteration, file_content)
-       out_f.write("# Encrypted by Ghost Developer\n# GitHub: github.com/CHICO-CP\n# Telegram: t.me/Gh0stDeveloper\n\n"+obfuscated_content)
+       out_f.write("# Encrypted by RezaSnif Developer\n# GitHub: github.com/RejctXvpn\n# Telegram: t.me/RezaSnif\n\n"+obfuscated_content)
     sprint(f"{success}{out_file} saved in {pwd}")
     mover(out_file)
 
@@ -370,7 +370,7 @@ def encryptem():
         encryptem()
     out_file= input(ask + "Output File: " + green)
     with open(in_file) as in_f, open(out_file, "w", encoding="utf-8") as out_f:
-        out_f.write("# Encrypted by Ghost Developer\n# GitHub: github.com/CHICO-CP\n# Telegram: t.me/Gh0stDeveloper\n\n")
+        out_f.write("# Encrypted by RezaSnif Developer\n# GitHub: github.com/RejctXvpn\n# Telegram: t.me/RezaSnif\n\n")
         out_f.write(encode_string(in_f.read(), alphabet))
         sprint(f"{success}{out_file} saved in {pwd}")
         mover(out_file)
