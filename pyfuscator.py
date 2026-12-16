@@ -130,9 +130,9 @@ def obfuscate_base64_zlib_marshal(file_content):
     # Codificar en base64
     b64_encoded = base64.b64encode(marshaled).decode()
     
-    code = f'''# Encrypted by Ghost Developer
-# GitHub: github.com/CHICO-CP
-# Telegram: t.me/Gh0stDeveloper
+    code = f'''# Encrypted by RezaSnif Developer
+# GitHub: github.com/RejctXvpn
+# Telegram: t.me/RezaSnif
 
 import base64, zlib, marshal
 
